@@ -44,3 +44,7 @@ Desktop.ini
 .cache/
 tmp/
 temp/
+
+# Rust build artifacts
+target/
+**/target/

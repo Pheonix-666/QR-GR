@@ -2,9 +2,11 @@
   "name": "qr-gr",
   "version": "1.0.0",
   "description": "Google Review QR Generator & Server",
-  "main": "server/server.js",
+  "main": "server/src/main.rs",
   "scripts": {
-    "start": "node server/server.js"
+    "start": "server\\target\\release\\qr-gr-server.exe",
+    "build": "cargo build --release --manifest-path server/Cargo.toml",
+    "test": "cargo test --manifest-path server/Cargo.toml"
   },
   "keywords": [],
   "author": "",

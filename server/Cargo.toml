@@ -1,0 +1,18 @@
+[package]
+name = "qr-gr-server"
+version = "1.0.0"
+edition = "2021"
+description = "Google Review QR Generator & Server (Rust / Axum + SQLite)"
+
+[dependencies]
+axum = "0.8"
+base64 = "0.22"
+image = { version = "0.25", default-features = false, features = ["png"] }
+qrcode = "0.14"
+rand = "0.8"
+rusqlite = { version = "0.31", features = ["bundled"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "net", "signal"] }
+tower-http = { version = "0.6", features = ["cors", "fs"] }
+url = "2"
